@@ -127,8 +127,4 @@ The app requests the following runtime permissions:
 - `POST_NOTIFICATIONS` — nearby place notifications
 - `INTERNET` — Firebase and Google Maps
 - `READ_EXTERNAL_STORAGE` — picking place photos
-
-## Notes
-
-- This repository is a student project and is kept for educational and portfolio purposes.
-- You must supply your own Google Maps API key before the map will render.
+  
